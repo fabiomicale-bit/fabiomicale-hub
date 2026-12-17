@@ -235,7 +235,7 @@ export default function HomePage() {
                 <span className="italic text-hub-gold">punto di partenza.</span>
               </h2>
               <p className="text-lg text-hub-ink-muted leading-relaxed mb-10 font-light">
-                Successo in 3 Passi non è solo un libro. È il manifesto operativo del metodo. Da qui nascono gli articoli, gli esercizi, la newsletter e PuntoZero, la community gratuita per chi riparte.
+                Successo in 3 Passi non è solo un libro. È il manifesto operativo del metodo. Da qui nascono gli articoli, gli esercizi e la newsletter.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/estratto" className="btn-gold px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-center">
