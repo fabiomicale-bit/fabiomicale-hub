@@ -303,40 +303,6 @@ export default function ChiSonoPage() {
         </div>
       </section>
 
-      {/* ── TESTIMONIANZE ────────────────────────────────────── */}
-      <section className="py-32 px-6 border-t border-hub-border/50">
-        <div className="max-w-4xl mx-auto">
-          <div className="badge-editorial mb-10 mx-auto w-fit">Cosa dicono</div>
-          <div className="grid md:grid-cols-3 gap-10">
-
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Avevo competenze solide ma non riuscivo a capire perché non bastassero più. Il Metodo mi ha aiutato a rimettere tutto in ordine: non quello che sapevo fare, ma come presentarlo e a chi. In sei mesi ho riposizionato completamente la mia attività.&rdquo;
-              </p>
-              <p className="text-sm font-medium text-hub-gold tracking-wide">Marco T.</p>
-              <p className="text-xs text-hub-ink-muted -mt-4">Consulente aziendale</p>
-            </div>
-
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Mi aspettavo il solito libro di crescita personale. Ho trovato invece uno strumento di lavoro vero, con struttura e sequenza. L&apos;ho riletto due volte. La seconda volta con la matita in mano.&rdquo;
-              </p>
-              <p className="text-sm font-medium text-hub-gold tracking-wide">Rossana M.</p>
-              <p className="text-xs text-hub-ink-muted -mt-4">Formatrice aziendale</p>
-            </div>
-
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Ho 51 anni, trent&apos;anni di esperienza nel settore e zero voglia di sentirmi dire che devo reinventarmi. Fabio non usa quella parola. Parla di metodo, di struttura, di passi concreti. È la differenza che cercavo.&rdquo;
-              </p>
-              <p className="text-sm font-medium text-hub-gold tracking-wide">Giorgio P.</p>
-              <p className="text-xs text-hub-ink-muted -mt-4">Dirigente in transizione</p>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
       {/* ── RACCORDO NEWSLETTER ──────────────────────────────── */}
       <section className="py-24 px-6 border-t border-hub-border/50">
         <div className="max-w-4xl mx-auto">
@@ -354,7 +320,7 @@ export default function ChiSonoPage() {
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-3xl font-serif font-medium mb-4">Ricevi Un Passo Avanti</h2>
           <p className="text-hub-ink-muted text-lg font-light leading-relaxed mb-10">
-            Una volta alla settimana, un contenuto pratico per applicare il Metodo Successo in 3 Passi.
+            Contenuti pratici per applicare il Metodo Successo in 3 Passi. Puoi iscriverti quando richiedi l&apos;estratto gratuito.
           </p>
           <Link href="/estratto" className="btn-gold px-12 py-5 text-[11px] font-bold uppercase tracking-[0.2em]">
             Inizia dall&apos;estratto gratuito

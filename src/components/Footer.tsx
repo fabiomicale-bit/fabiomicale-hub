@@ -61,7 +61,7 @@ export default function Footer() {
           <div className="bg-hub-cream p-8 rounded-2xl border border-hub-border">
             <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-hub-gold mb-4">Un Passo Avanti</h4>
             <p className="text-hub-ink/70 text-xs leading-relaxed mb-6">
-              La newsletter settimanale per applicare il Metodo Successo in 3 Passi.
+              La newsletter per applicare il Metodo Successo in 3 Passi.
             </p>
             <div className="pt-4 border-t border-hub-border/50">
                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-hub-gold">Iscrizioni Aperte</p>

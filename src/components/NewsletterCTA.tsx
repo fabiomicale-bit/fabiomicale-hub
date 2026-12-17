@@ -31,28 +31,28 @@ const variantCopy: Record<
     eyebrow: "UN PASSO AVANTI",
     title: "La newsletter per applicare il Metodo.",
     subtitle:
-      "Ogni settimana un contenuto pratico per rimettere ordine: una riflessione, uno strumento, un esercizio o un'applicazione dell'AI alla crescita Over 40. Iscrivendoti ricevi l'estratto gratuito del libro.",
+      "Contenuti pratici per rimettere ordine: una riflessione, uno strumento, un esercizio o un'applicazione dell'AI alla crescita Over 40. Iscrivendoti ricevi subito via email l'estratto gratuito del libro.",
     cta: "Iscriviti e scarica l'estratto",
   },
   "book-excerpt": {
     eyebrow: "ESTRATTO GRATUITO",
     title: "Scarica l'estratto gratuito.",
     subtitle:
-      "Ricevi i primi capitoli di 'Successo in 3 Passi — Edizione 2026' e iscriviti alla newsletter settimanale per iniziare il tuo percorso di ripartenza con metodo.",
+      "Ricevi i primi capitoli di 'Successo in 3 Passi — Edizione 2026' e, se vuoi, iscriviti alla newsletter per iniziare il tuo percorso di ripartenza con metodo.",
     cta: "Scarica l'estratto ora",
   },
   article: {
     eyebrow: "IL METODO NELLA TUA INBOX",
-    title: "Un Passo Avanti, ogni settimana.",
+    title: "Un Passo Avanti, la newsletter del metodo.",
     subtitle:
-      "Questo contenuto appartiene al Metodo Successo in 3 Passi. Iscriviti per ricevere applicazioni pratiche e l'estratto del libro.",
+      "Questo contenuto appartiene al Metodo Successo in 3 Passi. Iscriviti per ricevere applicazioni pratiche: l'estratto del libro ti arriva subito via email.",
     cta: "Iscriviti e ricevi l'estratto",
   },
   newsletter: {
     eyebrow: "UN PASSO AVANTI",
     title: "La newsletter per applicare il Metodo.",
     subtitle:
-      "Ogni settimana un contenuto pratico per rimettere ordine: una riflessione, uno strumento, un esercizio o un'applicazione dell'AI alla crescita Over 40.",
+      "Contenuti pratici per rimettere ordine: una riflessione, uno strumento, un esercizio o un'applicazione dell'AI alla crescita Over 40.",
     cta: "Iscriviti gratis",
   },
   "book-waitlist": {
@@ -168,9 +168,9 @@ export default function NewsletterCTA({ variant = "default" }: NewsletterCTAProp
           </div>
           <p className="text-2xl font-serif text-hub-ink mb-3">Ricevuto.</p>
           <p className="text-hub-ink-muted font-light">
-            {copy.successMessage ?? (newsletterAccepted
-              ? "Da ora riceverai Un Passo Avanti ogni settimana."
-              : "I tuoi dati sono stati registrati.")}
+            {copy.successMessage ?? (variant === "newsletter"
+              ? "Sei iscritto a Un Passo Avanti: riceverai i prossimi invii."
+              : "Ti ho inviato l'estratto via email: se non lo trovi entro pochi minuti, controlla Spam o Promozioni. Sei iscritto anche a Un Passo Avanti.")}
           </p>
         </div>
       </section>

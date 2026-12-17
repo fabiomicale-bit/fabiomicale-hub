@@ -29,7 +29,7 @@ export default function AreaRiservataPage() {
       {/* ── STATUS BLOCKS ──────────────────────────────────── */}
       <section className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-10">
+          <div className="grid gap-10 max-w-3xl mx-auto">
             {/* Area Free */}
             <div className="card-editorial p-12 flex flex-col justify-between bg-hub-white border-2 border-hub-border group">
               <div>
@@ -54,28 +54,6 @@ export default function AreaRiservataPage() {
               </div>
             </div>
 
-            {/* Area Premium */}
-            <div className="card-editorial p-12 flex flex-col justify-between bg-hub-charcoal text-white group">
-              <div>
-                <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center text-hub-gold mb-8 group-hover:bg-hub-gold group-hover:text-hub-ink transition-all duration-500">
-                  <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                  </svg>
-                </div>
-                <h3 className="text-3xl font-serif font-medium mb-6 text-white">Area Premium</h3>
-                <p className="text-white/40 text-base leading-relaxed mb-10 font-light">
-                  Uno spazio dedicato a chi vuole approfondire con corsi, masterclass e strumenti avanzati. L'Area Premium sarà attivata in una fase successiva del lancio.
-                </p>
-              </div>
-              <div className="flex flex-col items-center">
-                <div className="w-full bg-white/5 text-white/30 text-center py-5 rounded-full text-[11px] font-bold uppercase tracking-[0.2em] border border-white/10">
-                  Progetto Futuro
-                </div>
-                <p className="text-[10px] font-serif italic text-white/20 mt-4 text-center">
-                  I contenuti avanzati saranno sbloccati nella fase post-lancio.
-                </p>
-              </div>
-              </div>
             </div>
           </div>
         </div>

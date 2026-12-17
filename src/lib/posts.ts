@@ -2419,7 +2419,7 @@ Approfondimenti pratici su metodo, AI e lavoro. <a href="/newsletter">Iscriviti 
 
 <p>Pensa all'ultima email difficile che hai rimandato. Quella che hai in testa da ieri, da tre giorni, forse da una settimana. Aprila. Vai su claude.ai. Scrivi: "Sono [il tuo ruolo]. Ho questa situazione: [descrivi]. Aiutami a scrivere una risposta [tono desiderato], massimo [X] parole."</p>
 
-<p>Poi <a href="/newsletter">iscriviti alla newsletter per altri strumenti pratici ogni settimana</a>. Se vuoi inserire l'AI dentro un metodo più ampio, <a href="/estratto">inizia dall'estratto gratuito di Successo in 3 Passi</a>.</p>
+<p>Poi <a href="/newsletter">iscriviti alla newsletter per altri strumenti pratici</a>. Se vuoi inserire l'AI dentro un metodo più ampio, <a href="/estratto">inizia dall'estratto gratuito di Successo in 3 Passi</a>.</p>
 
     <section class="not-prose my-12 rounded-2xl border border-hub-border bg-hub-white p-6 shadow-sm">
       <p class="mb-2 text-[10px] font-bold uppercase tracking-[0.25em] text-hub-gold">Dal Blog al Video</p>

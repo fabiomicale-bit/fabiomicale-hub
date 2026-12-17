@@ -104,7 +104,7 @@ export default function ContattiPage() {
           <div className="text-center mb-16">
             <h2 className="text-3xl font-serif font-medium mb-4">Resta in contatto</h2>
             <p className="text-hub-ink-muted text-lg font-light leading-relaxed">
-              Iscriviti a Un Passo Avanti per ricevere contenuti pratici ogni settimana.
+              Iscriviti a Un Passo Avanti per ricevere contenuti pratici sul metodo.
             </p>
           </div>
           <NewsletterCTA variant="newsletter" />

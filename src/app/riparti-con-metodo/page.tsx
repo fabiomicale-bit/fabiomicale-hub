@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
+  // In sospeso finché non si decide il rapporto con PuntoZero (community gratuita, stesso pubblico)
+  // e la posizione fiscale per la vendita: pagina raggiungibile ma fuori da indice e sitemap.
+  robots: { index: false, follow: true },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

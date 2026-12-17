@@ -31,6 +31,14 @@ const nextConfig: NextConfig = {
         destination: "/blog/motivazione-o-struttura?utm_source=linkedin&utm_medium=social&utm_campaign=motivazione-o-struttura&utm_content=post-1-link-articolo",
         permanent: false,
       },
+      // La newsletter «Un Passo Avanti» non ha ancora invii regolari: la vecchia pagina /newsletter
+      // prometteva un dossier domenicale e un Hub premium inesistenti. Fino all'avvio degli invii
+      // l'iscrizione passa dal modulo dell'estratto (consenso newsletter facoltativo). Temporaneo (307).
+      {
+        source: '/newsletter',
+        destination: '/estratto',
+        permanent: false,
+      },
       // Redirect vecchie URL
       {
         source: '/quando-un-progetto-e-operativo-ma-non-e-sotto-controllo',

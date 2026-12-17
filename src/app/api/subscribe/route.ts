@@ -52,6 +52,9 @@ export async function POST(req: NextRequest) {
   const isBookExcerpt = variant === "book-excerpt";
   const isBookWaitlist = variant === "book-waitlist";
   const isNewsletter = NEWSLETTER_VARIANTS.includes(variant);
+  // I moduli "default" (pagine del metodo) e "article" (articoli del blog) promettono l'estratto
+  // ("Iscriviti e ricevi l'estratto"): lo ricevono via email come chi passa da /estratto.
+  const sendsExcerpt = isBookExcerpt || variant === "default" || variant === "article";
 
   if (!isBookExcerpt && !isBookWaitlist && !isNewsletter) {
     console.warn(`[subscribe] Variant non supportata: "${variant}" — richiesta rifiutata.`);
@@ -160,8 +163,8 @@ export async function POST(req: NextRequest) {
     }
   }
 
-  // --- 3. Resend (solo book-excerpt) ---
-  if (isBookExcerpt) {
+  // --- 3. Resend (estratto: book-excerpt, default, article) ---
+  if (sendsExcerpt) {
     const RESEND_API_KEY = process.env.RESEND_API_KEY;
 
     if (RESEND_API_KEY) {

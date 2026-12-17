@@ -164,51 +164,15 @@ export default function HomePage() {
             <div className="border border-hub-border/60 p-8 space-y-4">
               <h3 className="font-serif text-lg font-medium">La newsletter mantiene il passo</h3>
               <p className="text-hub-ink-muted text-base leading-relaxed font-light">
-                Un Passo Avanti porta ogni settimana un contenuto pratico per non lasciare il metodo fermo sulla carta.
+                Un Passo Avanti è la newsletter del metodo: contenuti pratici per non lasciarlo fermo sulla carta. Puoi iscriverti quando richiedi l&apos;estratto gratuito.
               </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── TESTIMONIANZE — PRIMA SERIE ──────────────────────── */}
-      <section className="py-32 px-6 border-t border-hub-border/50">
-        <div className="max-w-4xl mx-auto space-y-12">
-          <div className="badge-editorial mx-auto w-fit">Cosa dicono</div>
-          <div className="grid md:grid-cols-3 gap-10">
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Non cercavo un altro corso. Cercavo un modo per rimettere ordine in quello che facevo già. Il metodo mi ha dato esattamente quello.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Simona B.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Responsabile HR</p>
-              </div>
-            </div>
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Usavo l&apos;AI da mesi, ma senza un metodo era solo un altro strumento aperto sul desktop. Successo in 3 Passi ha cambiato il modo in cui la integro nel lavoro.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Luca V.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Imprenditore</p>
-              </div>
-            </div>
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;La newsletter Un Passo Avanti è l&apos;unica che leggo ogni settimana. Concreta, breve, applicabile. Non ci sono promesse, solo strumenti.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Carla M.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Consulente strategica</p>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* ── COSA TROVI QUI ───────────────────────────────────── */}
-      <section className="py-32 px-6 bg-hub-bg-alt border-t border-hub-border/50">
+      <section className="py-32 px-6 border-t border-hub-border/50">
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-[1fr_2fr] gap-16 items-start">
             <h2 className="text-2xl font-serif italic text-hub-gold">Cosa trovi qui</h2>
@@ -237,7 +201,7 @@ export default function HomePage() {
       </section>
 
       {/* ── IL PRIMO PASSO RESTA SEMPLICE ────────────────────── */}
-      <section className="py-32 px-6 border-t border-hub-border/50">
+      <section className="py-32 px-6 bg-hub-bg-alt border-t border-hub-border/50">
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-[1fr_2fr] gap-16 items-start">
             <h2 className="text-2xl font-serif italic text-hub-gold">Il primo passo</h2>
@@ -261,42 +225,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── TESTIMONIANZE — SECONDA SERIE ────────────────────── */}
-      <section className="py-32 px-6 bg-hub-bg-alt border-t border-hub-border/50">
-        <div className="max-w-4xl mx-auto space-y-12">
-          <div className="badge-editorial mx-auto w-fit">Altre voci</div>
-          <div className="grid md:grid-cols-3 gap-10">
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Avevo provato molte cose dopo i 45 anni. Il problema era sempre lo stesso: iniziavo bene, poi perdevo il filo. Con questo metodo ho finalmente un sistema di revisione che regge.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Davide R.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Manager in transizione</p>
-              </div>
-            </div>
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Il libro non è fatto per essere letto in una volta. È fatto per essere usato. Ogni volta che rileggo un capitolo trovo qualcosa che posso applicare subito.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Elena P.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Professionista, 47 anni</p>
-              </div>
-            </div>
-            <div className="flex flex-col gap-6 border border-hub-border/60 p-8">
-              <p className="text-hub-ink-muted text-base leading-relaxed font-light italic">
-                &ldquo;Lavoro nella formazione da vent&apos;anni. Ho letto decine di libri sul metodo. Questo è uno dei pochi che non promette una vita perfetta, ma propone una sequenza che puoi iniziare domani mattina.&rdquo;
-              </p>
-              <div>
-                <p className="text-sm font-medium text-hub-gold tracking-wide">Roberto F.</p>
-                <p className="text-xs text-hub-ink-muted mt-1">Formatore aziendale</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* ── SEZIONE 4 — IL LIBRO ────────────────────────────────────────── */}
       <section className="py-32 px-6 bg-hub-bg-warm">
         <div className="max-w-6xl mx-auto">
@@ -307,7 +235,7 @@ export default function HomePage() {
                 <span className="italic text-hub-gold">punto di partenza.</span>
               </h2>
               <p className="text-lg text-hub-ink-muted leading-relaxed mb-10 font-light">
-                Successo in 3 Passi non è solo un libro. È il manifesto operativo del metodo. Da qui nasce l’intero sito: articoli, esercizi, newsletter, area riservata, percorsi futuri e contenuti premium.
+                Successo in 3 Passi non è solo un libro. È il manifesto operativo del metodo. Da qui nascono gli articoli, gli esercizi, la newsletter e PuntoZero, la community gratuita per chi riparte.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/estratto" className="btn-gold px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-center">
@@ -341,9 +269,9 @@ export default function HomePage() {
           <div className="bg-white border border-hub-border rounded-[40px] overflow-hidden shadow-2xl">
             <div className="p-12 md:p-20 text-center border-b border-hub-border bg-hub-cream/30">
                <h2 className="text-4xl font-serif font-medium mb-6">Un Passo Avanti</h2>
-               <p className="text-hub-gold text-[11px] font-bold uppercase tracking-[0.3em] mb-8">La newsletter settimanale per applicare il Metodo</p>
+               <p className="text-hub-gold text-[11px] font-bold uppercase tracking-[0.3em] mb-8">La newsletter per applicare il Metodo</p>
                <p className="text-hub-ink-muted text-lg font-light leading-relaxed mb-10 max-w-2xl mx-auto">
-                 Ogni settimana ricevi un contenuto pratico per rimettere ordine nel tuo percorso professionale: una riflessione, uno strumento, un esercizio o un’applicazione concreta dell’AI alla crescita Over 40.
+                 Contenuti pratici per rimettere ordine nel tuo percorso professionale: una riflessione, uno strumento, un esercizio o un’applicazione concreta dell’AI alla crescita Over 40.
                </p>
                <div className="inline-block bg-hub-gold/10 border border-hub-gold/20 px-6 py-3 rounded-full">
                  <p className="text-hub-ink text-xs font-medium">

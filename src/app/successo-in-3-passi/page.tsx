@@ -278,8 +278,7 @@ export default function SuccessoIn3PassiPage() {
                 </p>
               </div>
               <p className="mt-8 text-[11px] font-bold uppercase tracking-[0.35em] text-hub-gold">
-                Su fabiomicale.com pubblica articoli, strumenti e la newsletter settimanale Un Passo
-                Avanti.
+                Su fabiomicale.com pubblica articoli, strumenti e la newsletter Un Passo Avanti.
               </p>
             </div>
           </div>
