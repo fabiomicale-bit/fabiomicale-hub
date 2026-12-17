@@ -1,8 +1,22 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { clientIp, isRateLimited } from '@/lib/rateLimit'
+import { isValidEmail, multiLine, singleLine } from '@/lib/leadForms'
 
 export async function POST(req: NextRequest) {
   try {
-    const { nome, email, messaggio, articolo } = await req.json()
+    if (isRateLimited(`commento:${clientIp(req.headers)}`)) {
+      return NextResponse.json(
+        { success: false, error: 'Troppe richieste. Riprova tra qualche minuto.' },
+        { status: 429 }
+      )
+    }
+
+    const body = await req.json()
+    const nome = singleLine(body?.nome, 80)
+    const email = typeof body?.email === 'string' ? body.email.trim() : ''
+    const articolo = singleLine(body?.articolo, 200)
+    const messaggioOriginale = typeof body?.messaggio === 'string' ? body.messaggio : ''
+    const messaggio = multiLine(messaggioOriginale, 2000)
 
     if (!nome || !email || !messaggio) {
       return NextResponse.json(
@@ -11,14 +25,14 @@ export async function POST(req: NextRequest) {
       )
     }
 
-    if (!email.includes('@')) {
+    if (!isValidEmail(email)) {
       return NextResponse.json(
         { success: false, error: 'Email non valida.' },
         { status: 400 }
       )
     }
 
-    if (messaggio.length > 2000) {
+    if (messaggioOriginale.length > 2000) {
       return NextResponse.json(
         { success: false, error: 'Il messaggio è troppo lungo (max 2000 caratteri).' },
         { status: 400 }
@@ -28,8 +42,12 @@ export async function POST(req: NextRequest) {
     const RESEND_API_KEY = process.env.RESEND_API_KEY
 
     if (!RESEND_API_KEY) {
-      console.log('NUOVO COMMENTO:', { nome, email, messaggio, articolo })
-      return NextResponse.json({ success: true })
+      // Nessun dato personale nei log: senza chiave Resend il commento non può essere recapitato.
+      console.error('[commento] RESEND_API_KEY non configurato: commento non recapitato.')
+      return NextResponse.json(
+        { success: false, error: 'Servizio non disponibile. Riprova più tardi.' },
+        { status: 503 }
+      )
     }
 
     const emailBody = `
@@ -62,7 +80,11 @@ Inviato da fabiomicale.com
     })
 
     if (!res.ok) {
-      console.error('Errore Resend:', await res.text())
+      console.error('[commento] Errore Resend:', res.status)
+      return NextResponse.json(
+        { success: false, error: 'Non è stato possibile inviare il messaggio. Riprova più tardi.' },
+        { status: 502 }
+      )
     }
 
     return NextResponse.json({ success: true })

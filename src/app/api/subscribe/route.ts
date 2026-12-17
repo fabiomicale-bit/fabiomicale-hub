@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
+import { clientIp, isRateLimited } from "@/lib/rateLimit";
+import { escapeHtml, isValidEmail, singleLine } from "@/lib/leadForms";
 
 const ESTRATTO_PDF_URL =
   "https://www.fabiomicale.com/downloads/estratto-successo-in-3-passi-2026.pdf";
@@ -16,8 +18,16 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const email: string | undefined = body?.email;
-  const nome: string | undefined = body?.nome;
+  // Limite di frequenza di base per indirizzo IP (vedi src/lib/rateLimit.ts).
+  if (isRateLimited(`subscribe:${clientIp(req.headers)}`)) {
+    return NextResponse.json(
+      { success: false, error: "Troppe richieste. Riprova tra qualche minuto." },
+      { status: 429 }
+    );
+  }
+
+  const email: string | undefined = typeof body?.email === "string" ? body.email.trim() : undefined;
+  const nome: string | undefined = singleLine(body?.nome, 80) || undefined;
   const cognome: string | undefined = body?.cognome;
   const telefono: string | undefined = body?.telefono;
   const sitoweb: string | undefined = body?.sitoweb;
@@ -41,7 +51,7 @@ export async function POST(req: NextRequest) {
   }
 
   // --- Email validation ---
-  if (!email || !email.includes("@")) {
+  if (!isValidEmail(email)) {
     return NextResponse.json(
       { success: false, error: "Email non valida." },
       { status: 400 }
@@ -182,7 +192,7 @@ export async function POST(req: NextRequest) {
             html: `
               <div style="font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; color: #0A0A0A; max-width: 600px; margin: 0 auto; padding: 40px 20px;">
                 <h1 style="font-size: 24px; font-weight: bold; margin-bottom: 24px; font-family: serif;">Successo in 3 Passi</h1>
-                <p>Ciao ${nome || "Amico"},</p>
+                <p>Ciao ${escapeHtml(nome) || "Amico"},</p>
                 <p>ecco l'estratto gratuito di <em>Successo in 3 Passi — Edizione 2026</em>.</p>
                 <p>Non è un riassunto promozionale: è un primo ingresso reale nel Metodo.</p>
                 <p>Il punto di partenza è semplice:<br/>
